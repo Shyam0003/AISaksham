@@ -1,0 +1,10 @@
+Metric,Value
+Best Model,Gradient Boosting
+Accuracy,89.7%
+Precision,86.3%
+Recall,75.0%
+F1-Score,80.3%
+Lifestyle Improvement,+1.3%
+Smoking Impact,24.5%
+Diet Impact,19.8%
+Exercise Impact,17.1%

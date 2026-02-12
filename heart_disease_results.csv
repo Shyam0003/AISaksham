@@ -1,0 +1,7 @@
+Model,Accuracy
+Gradient Boosting,89.66666666666666
+Logistic Regression,89.33333333333333
+Support Vector Machine,86.0
+Random Forest,84.33333333333334
+K-Nearest Neighbors,78.66666666666666
+Decision Tree,76.0
